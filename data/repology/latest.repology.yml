@@ -98,6 +98,17 @@
     - p3dimaria@hotmail.it
   licenses:
     - BSD-2-Clause
+- repo: nix_stable_26_11
+  srcname: xxh
+  visiblename: xxh
+  version: 0.8.16
+  origversion: null
+  status: newest
+  summary: Bring your favorite shell wherever you go through SSH
+  maintainers:
+    - p3dimaria@hotmail.it
+  licenses:
+    - BSD-2-Clause
 - repo: nix_unstable
   srcname: xxh
   visiblename: xxh
