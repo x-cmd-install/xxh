@@ -14,13 +14,13 @@ x install xxh
 
 ## Code insight
 
-Total: **1,378** lines of code across **20** files in the top 5 languages.
+Total: **1,384** lines of code across **21** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Python | 1,082 | 18 | 175 | 5 |
+| Dockerfile | 74 | 7 | 33 | 7 |
 | Sh | 69 | 6 | 20 | 6 |
-| Dockerfile | 68 | 3 | 31 | 6 |
 | Yaml | 40 | 15 | 5 | 1 |
 | Zsh | 38 | 8 | 5 | 2 |
 
@@ -42,35 +42,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `0.8.16` (2026-04-06)
-- **Last commit**: 2026-06-02
+- **Last commit**: 2026-12-11
 
 ## Popularity
 
-- **Stars**: 6,142 · **Forks**: 125 · **Open issues**: 101 · **Contributors**: 27
+- **Stars**: 6,144 · **Forks**: 127 · **Open issues**: 101 · **Contributors**: 28
 
 ## Totals (cumulative)
 
-- **Releases**: 92 · **Merged PRs**: 67 · **Open PRs**: 0 · **Closed issues**: 71 · **Open issues**: 30 · **Commits**: 809
+- **Releases**: 92 · **Merged PRs**: 68 · **Open PRs**: 1 · **Closed issues**: 71 · **Open issues**: 30 · **Commits**: 814
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-13 | 0 | 0 | 0 | 1 | 0 | 0 |
-| 360d | 2025-12-15 | 2 | 2 | 0 | 1 | 1 | 10 |
-| last720d | 2024-12-20 | 2 | 2 | 0 | 6 | 4 | 15 |
-
-## Distribution status
-
-Reported by **11** distros on [repology.org](https://repology.org/project/xxh). **5** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.8.16` | ✅ latest |
-| Nix unstable | `0.8.16` | ✅ latest |
+| 30d | 2026-11-11 | 0 | 1 | 1 | 0 | 0 | 4 |
+| last60d | 2026-10-12 | 0 | 1 | 1 | 0 | 0 | 4 |
+| 90d | 2026-09-12 | 0 | 1 | 1 | 0 | 0 | 4 |
+| last180d | 2026-06-14 | 0 | 1 | 1 | 1 | 0 | 4 |
+| 360d | 2025-12-16 | 2 | 3 | 1 | 1 | 1 | 14 |
+| last720d | 2024-12-21 | 2 | 3 | 1 | 6 | 4 | 20 |
 
 ## Improve this data
 
@@ -81,4 +72,4 @@ Install metadata for xxh lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:19:33Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:02:56Z._
