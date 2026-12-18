@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,143 · **Forks**: 126 · **Open issues**: 101 · **Contributors**: 28
+- **Stars**: 6,144 · **Forks**: 126 · **Open issues**: 101 · **Contributors**: 28
 
 ## Totals (cumulative)
 
@@ -56,21 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 2 | 1 | 0 | 0 | 6 |
-| last60d | 2026-10-18 | 0 | 2 | 1 | 0 | 0 | 6 |
-| 90d | 2026-09-18 | 0 | 2 | 1 | 0 | 0 | 6 |
-| last180d | 2026-06-20 | 0 | 2 | 1 | 1 | 0 | 6 |
-| 360d | 2025-12-22 | 2 | 4 | 1 | 1 | 1 | 16 |
-| last720d | 2024-12-27 | 2 | 4 | 1 | 7 | 3 | 23 |
-
-## Distribution status
-
-Reported by **11** distros on [repology.org](https://repology.org/project/xxh). **5** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.8.16` | ✅ latest |
-| Nix unstable | `0.8.16` | ✅ latest |
+| 30d | 2026-11-18 | 0 | 2 | 1 | 0 | 0 | 6 |
+| last60d | 2026-10-19 | 0 | 2 | 1 | 0 | 0 | 6 |
+| 90d | 2026-09-19 | 0 | 2 | 1 | 0 | 0 | 6 |
+| last180d | 2026-06-21 | 0 | 2 | 1 | 1 | 0 | 6 |
+| 360d | 2025-12-23 | 2 | 4 | 1 | 1 | 1 | 16 |
+| last720d | 2024-12-28 | 2 | 4 | 1 | 7 | 3 | 23 |
 
 ## Improve this data
 
@@ -81,4 +72,4 @@ Install metadata for xxh lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T06:01:26Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:03:00Z._
