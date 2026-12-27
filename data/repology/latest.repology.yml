@@ -120,3 +120,27 @@
     - p3dimaria@hotmail.it
   licenses:
     - BSD-2-Clause
+- repo: vaur
+  srcname: xxh-appimage
+  binname: xxh-appimage
+  visiblename: xxh-appimage
+  version: 0.8.10
+  origversion: 0.8.10-2
+  status: outdated
+  summary: Bring your favorite shell wherever you go through the ssh.
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - BSD
+- repo: vaur
+  srcname: xxh-git
+  binname: xxh-git
+  visiblename: xxh-git
+  version: 0.8.6.r11.g07ac6a3
+  origversion: 0.8.6.r11.g07ac6a3-1
+  status: rolling
+  summary: Bring your favorite shell wherever you go through the ssh
+  maintainers:
+    - soraxas@aur
+  licenses:
+    - BSD
